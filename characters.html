@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/w3.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>CHARACTERS</title>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="story.html">Story</a> <a href="characters.html">Characters</a>
+                <a href="gameplay.html">Gameplay</a>
+                <a href="soundtracks.html">Soundtracks</a>
+                <a href="report.html">Report</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="characters-container">
+        <div class="terminal-header w3-center">
+            <h1 class="glitch-text">// CHARACTER_ROSTER //</h1>
+            <p>SYSTEM ANALYSIS | DOSSIER PROTOCOLS | FRAMES</p>
+        </div>
+        <div class="characters-bg" id="bgChar">
+            <img src="images/characters/characters-bg.png" alt="">
+            <img src="images/characters/characters-bg.png" alt="Main Trio">
+            <div class="dim-overlay"></div>
+        </div>
+        <div class="characters-wrapper">
+            <button class="nav-arrow nav-arrow-left" id="scrollLeft">‹</button>
+            <button class="nav-arrow nav-arrow-right" id="scrollRight">›</button>
+
+            <div class="characters-scroll" id="charactersScroll">
+
+                <div class="character-card" data-character="zero">
+                    <div class="character-visual">
+                        <img src="images/characters/Zero.gif" alt="ZERO">
+                        <div class="character-name">ZERO</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="child">
+                    <div class="character-visual">
+                        <img src="images/characters/TheChild.gif" alt="THE CHILD">
+                        <div class="character-name">THE CHILD</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="therapist">
+                    <div class="character-visual">
+                        <img src="images/characters/ThePsychiatrist.gif" alt="THE PSYCHIATRIST">
+                        <div class="character-name">THE PSYCHIATRIST</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="v">
+                    <div class="character-visual">
+                        <img src="images/characters/V.gif" alt="V">
+                        <div class="character-name">V</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="snow">
+                    <div class="character-visual">
+                        <img src="images/characters/Snow.gif" alt="SNOW">
+                        <div class="character-name">SNOW</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="headhunter">
+                    <div class="character-visual">
+                        <img src="images/characters/HeadHunter.gif" alt="HEADHUNTER">
+                        <div class="character-name">HEADHUNTER</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="dragon">
+                    <div class="character-visual">
+                        <img src="images/characters/Dragon.gif" alt="THE DRAGON">
+                        <div class="character-name">THE DRAGON</div>
+                    </div>
+                </div>
+
+                <div class="character-card" data-character="leon">
+                    <div class="character-visual">
+                        <img src="images/characters/Leon.gif" alt="LEON">
+                        <div class="character-name">LEON</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="character-modal" id="characterModal">
+            <div class="modal-content w3-animate-zoom">
+                <span class="modal-close">&times;</span>
+                <div class="modal-header">
+                    <h2 class="modal-title" id="modalName"></h2>
+                    <div class="modal-role" id="modalRole"></div>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-image">
+                        <img id="modalImage" src="" alt="" class="w3-image">
+                    </div>
+                    <div class="modal-bio" id="modalBio"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer></footer>
+    <script src="scripts/characters.js"></script>
+</body>
+
+</html>

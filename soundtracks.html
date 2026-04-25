@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/w3.css">
+    <link rel="stylesheet" href="styles/styles.css">
+    <title>SOUNDTRACK</title>
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="story.html">Story</a> <a href="characters.html">Characters</a>
+                <a href="gameplay.html">Gameplay</a>
+                <a href="soundtracks.html">Soundtracks</a>
+                <a href="report.html">Report</a>
+            </nav>
+        </div>
+    </header>
+    <main class="terminal-container">
+        <div class="story-bg">
+            <img src="images/soundtracks/plug-bg.png" alt="Main Trio">
+            <div class="dim-overlay"></div>
+        </div>
+        <div class="terminal-header w3-center">
+            <h1 class="glitch-text">// AUDIO_SYSTEM //</h1>
+            <p>KATANA ZERO OST | FORMAT: MP3 | CLEARANCE: PUBLIC</p>
+        </div>
+
+        <div class="terminal-window">
+            <div class="terminal-title-bar">
+                <span class="terminal-title">ZERO@AUDIO:~$</span>
+                <div class="terminal-buttons">
+                    <span class="btn-close">×</span>
+                    <span class="btn-minimize">−</span>
+                    <span class="btn-maximize">□</span>
+                </div>
+            </div>
+
+            <div class="terminal-content">
+                <div class="album-section">
+                    <div class="album-art">
+                        <img src="images/soundtracks/albumcover.png" alt="Katana Zero OST" id="albumArt" class="w3-image">
+                    </div>
+                    <div class="now-playing-info">
+                        <div class="status-line">> STATUS: <span id="playerStatus">IDLE</span></div>
+                        <div class="track-line">> NOW_PLAYING: <span id="nowPlayingTrack">---</span></div>
+                        <div class="time-line">> TIME: <span id="currentTime">00:00</span> / <span
+                                id="duration">00:00</span></div>
+                    </div>
+                </div>
+
+                <div class="visualizer-section">
+                    <div class="visualizer" id="visualizer">
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                        <span class="bar">|</span>
+                    </div>
+                </div>
+
+                <div class="control-panel">
+                    <button class="terminal-btn" id="prevBtn">> PREV</button>
+                    <button class="terminal-btn" id="playPauseBtn">> PLAY</button>
+                    <button class="terminal-btn" id="nextBtn">> NEXT</button>
+                    <button class="terminal-btn" id="shuffleBtn">> SHUFFLE: OFF</button>
+                </div>
+
+                <div class="tracklist-section">
+                    <div class="section-header">> AVAILABLE_TRACKS: 38</div>
+                    <div class="tracklist" id="tracklist"></div>
+                </div>
+            </div>
+        </div>
+
+        <audio id="audioPlayer" preload="metadata"></audio>
+    </main>
+    <footer></footer>
+    <script src="scripts/soundtracks.js"></script>
+</body>
+
+</html>
